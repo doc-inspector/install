@@ -1,9 +1,38 @@
 {
-    "version":  "3.0.6",
-    "last_update":  "2026-10-13T16:04",
+    "version":  "3.0.7",
+    "last_update":  "2026-11-25T18:05",
     "download_url":  "https://github.com/doc-inspector/install/releases/download/last_update/DocInspector_Setup.exe",
     "history":  [
-                    {
+                    
+        
+        {
+    "version": "3.0.7",
+    "date": "November 25, 2026",
+    "changes_en": [
+        "Security Engine Upgrade: Updated bundled PDF rendering and processing components, including Ghostscript (upgraded to 10.08.0), resolving recent upstream vulnerabilities and ensuring hardened, secure document execution.",
+        "Digital Signatures & Visual Stamps Protection: Enhanced the document sanitization engine to automatically protect legal digital signatures and electronic validation stamps (/Widget and /Sig) from being removed when cleaning visual comments and annotations.",
+        "Full Settings & Session Memory: All application preferences are now remembered across restarts, including window size and screen position, folder paths, DPI rendering settings, processing speed profiles, and individual tool configurations.",
+        "Forensic Redaction Hardening: Reinforced text redaction processing to guarantee permanent black-out of sensitive PII data at the pixel level, completely destroying the underlying text stream and preventing any forensic recovery.",
+        "Mandatory Security & Integrity Checks: Improved automated update verification and offline grace period enforcement to ensure all active workstations run compliant and secure versions."
+    ],
+    "changes_ro": [
+        "Actualizare Critică de Securitate: S-au actualizat componentele interne de procesare și randare PDF, inclusiv Ghostscript (la versiunea 10.08.0), remediind recentele vulnerabilități upstream și asigurând o procesare complet securizată a documentelor.",
+        "Protejarea Semnăturilor Digitale și a Ștampilelor Vizuale: S-a optimizat modulul de sanitizare pentru a proteja automat semnăturile electronice legale și ștampilele de validare (/Widget și /Sig) împotriva ștergerii accidentale la eliminarea comentariilor și notițelor.",
+        "Memorarea Completă a Setărilor și a Sesiunii: Aplicația reține acum automat toate preferințele la repornire — dimensiunea și poziția ferestrei, căile directoarelor, setările DPI, profilul de viteză și toate opțiunile din ferestrele uneltelor.",
+        "Integritate Forensică pentru Cenzurarea Datelor (Redact): S-a consolidat mecanismul de mascare PII pentru a garanta arderea pixelilor negri și eliminarea fizică a textului din fișier, făcând imposibilă recuperarea sau vizualizarea caracterelor ascunse.",
+        "Verificare Avansată a Integrității și Actualizărilor: S-au îmbunătățit verificarea automată a noilor versiuni și politicile de funcționare offline pentru a asigura rularea doar a versiunilor autorizate și conforme."
+    ],
+    "changes_ru": [
+        "Обновление системы безопасности: Обновлены встроенные модули рендеринга и обработки PDF, включая Ghostscript (10.08.0), для устранения уязвимостей и безопасной работы.",
+        "Сохранение цифровых подписей и электронных штампов: Модуль санитации оптимизирован для автоматической защиты юридических подписей (/Widget, /Sig) при удалении заметок и комментариев.",
+        "Полное запоминание настроек и сессии: Приложение сохраняет положение и размер окна, пути к папкам, параметры DPI, скорость обработки и все конфигурации инструментов.",
+        "Гарантия необратимого скрытия данных (Redaction): Усилен механизм цензурирования — скрытый текст физически уничтожается на уровне пикселей и потока данных.",
+        "Контроль целостности и обязательных обновлений: Улучшены механизмы автоматической проверки обновлений и офлайн-работы для поддержания безопасности всех рабочих станций."
+    ]
+},
+        
+      
+        {
                         "version":  "3.0.6",
                         "date":  "October 13, 2026",
                         "changes_en":  [
