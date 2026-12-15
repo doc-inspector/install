@@ -1,4 +1,16 @@
-        {
+
+
+{
+    "version":  "3.0.8",
+    "last_update":  "2026-12-15T15:05",
+    "download_url":  "https://github.com/doc-inspector/install/releases/download/last_update/DocInspector_Setup.exe",
+    "history":  [
+
+
+
+
+
+{
             "version": "3.0.8",
             "date": "December 15, 2026",
             "changes_en": [
@@ -14,22 +26,6 @@
                 "Улучшения Smart OCR и таймера выполнения: Усовершенствовано автоматическое определение отсканированных страниц с короткими водяными знаками и исправлено отображение таймера в реальном времени во время обработки."
             ]
         },
-
-
-
-
-
-
-
-
-
-
-
-{
-    "version":  "3.0.7",
-    "last_update":  "2026-11-25T18:05",
-    "download_url":  "https://github.com/doc-inspector/install/releases/download/last_update/DocInspector_Setup.exe",
-    "history":  [
                     
         
         {
