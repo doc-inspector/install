@@ -1,3 +1,30 @@
+        {
+            "version": "3.0.8",
+            "date": "December 15, 2026",
+            "changes_en": [
+                "Simple Bundle Index — Standardized Table Format (Excel & PDF): Updated the generated Excel (.xlsx) and PDF (.pdf) summary reports to a clean classic black-and-white bordered layout (Times New Roman 11pt) with structured columns (Nr_doc, Nume_document, Nr_pagini) and an inline Total_pagini summary row directly beneath the document list.",
+                "Smart OCR & Live Timer Refinements: Improved automatic scanned-page detection for documents containing short text watermarks and fixed the real-time elapsed processing timer."
+            ],
+            "changes_ro": [
+                "Simple Bundle Index — Format Tabelar Standardizat (Excel & PDF): S-a actualizat formatul vizual al raportului generat (.xlsx și .pdf) într-un tabel clasic alb-negru cu chenare subțiri negre (Times New Roman 11pt), coloane standardizate (Nr_doc, Nume_document, Nr_pagini) și rândul Total_pagini plasat direct sub lista documentelor.",
+                "Îmbunătățiri Smart OCR și Cronometru Execuție: S-a perfecționat detecția automată a paginilor scanate care conțin watermark-uri scurte și s-a corectat afișarea în timp real a cronometrului în timpul procesării."
+            ],
+            "changes_ru": [
+                "Simple Bundle Index — Стандартизированный формат таблиц (Excel и PDF): Обновлен визуальный формат отчетов (.xlsx и .pdf) — классическая черно-белая таблица с четкими границами (Times New Roman 11pt), колонками Nr_doc, Nume_document, Nr_pagini и итоговой строкой Total_pagini прямо под списком документов.",
+                "Улучшения Smart OCR и таймера выполнения: Усовершенствовано автоматическое определение отсканированных страниц с короткими водяными знаками и исправлено отображение таймера в реальном времени во время обработки."
+            ]
+        },
+
+
+
+
+
+
+
+
+
+
+
 {
     "version":  "3.0.7",
     "last_update":  "2026-11-25T18:05",
